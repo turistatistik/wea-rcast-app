@@ -1,3 +1,5 @@
+<img src="icon.png" width="96" alt="Wea'rcast icon">
+
 # Wea'rcast
 
 **What to wear for every trip, from the forecast.** An Android app that tells you what to wear for the
